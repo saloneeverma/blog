@@ -135,3 +135,13 @@ h1 {
     font-variant: small-caps;
     border-bottom: 1px dashed;
 }
+
+ul li {
+	margin: 20px 0;
+	list-style-type: disc;
+}
+
+ul li ul li {
+	margin: 10px 0;
+	list-style-type: none;
+}
